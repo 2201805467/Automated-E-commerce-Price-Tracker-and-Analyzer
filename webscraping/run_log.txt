@@ -1,0 +1,5 @@
+--- Starting Price Tracker Script ---
+-> Fetching data from: https://www.amazon.com/BOGG-BAG-Boysenberry-Lightweight-Washable/dp/B0F15NHTM4/ref=Sept_thelist_fashm_grid?pf_rd_p=0135cd20-fdf0-4901-b0b3-f853c8078870&pf_rd_r=PG3APJGGDZH6T503HRHA&sr=1-1-23ae6021-42dc-4518-8857-22571f28a85a
+-> Successfully extracted price: $55.0 for BOGG BAG - Tote for Beach, Poo...
+-> Appended data to price_history.csv.
+-> Successfully generated price history plot: price_history.png
